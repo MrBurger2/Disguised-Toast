@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "1ebca9a5-488d-428f-bc86-f1a4933bea9c"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -27,11 +28,8 @@
             "styles": [
               "src/styles.css"
             ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "ssr": {
-              "entry": "src/server.ts"
-            }
+            
+            "ssr": false
           },
           "configurations": {
             "production": {
